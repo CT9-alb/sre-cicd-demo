@@ -1,0 +1,9 @@
+.git
+.venv
+__pycache__
+.pytest_cache
+tests
+.github
+k8s
+README.md
+
